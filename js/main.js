@@ -49,14 +49,10 @@ function initInfiniteCarousel() {
 
     playAllVideos();
 
-    // One-time gesture listener to guarantee playback if browser policies defer unmuted/muted autoplay
-    const unlockAutoplay = () => {
-      playAllVideos();
-      window.removeEventListener('touchstart', unlockAutoplay);
-      window.removeEventListener('click', unlockAutoplay);
-    };
-    window.addEventListener('touchstart', unlockAutoplay, { passive: true, once: true });
-    window.addEventListener('click', unlockAutoplay, { once: true });
+    // One-time touch listener to guarantee playback on mobile where autoplay
+    // requires a user gesture. Using 'touchstart' (not 'click') avoids swallowing
+    // the first tap on any link, which would cause a double-click-to-navigate bug.
+    window.addEventListener('touchstart', playAllVideos, { passive: true, once: true });
   };
 
   setupInitialLayout();
