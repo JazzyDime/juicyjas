@@ -63,6 +63,20 @@ body {
   position: relative;
   padding-top: 6px;
   margin-bottom: 22px;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 14%,
+    black 86%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 14%,
+    black 86%,
+    transparent 100%
+  );
 }
 
 .carousel-stage {
