@@ -37,8 +37,6 @@ body {
   background-color: var(--bg-page);
   color: var(--text-main);
   min-height: 100vh;
-  display: flex;
-  justify-content: center;
   padding: 20px 16px 84px;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
@@ -388,14 +386,18 @@ body {
    ========================================================================== */
 .floating-tip-wrapper {
   position: fixed;
+  bottom: 18px;
   bottom: calc(18px + env(safe-area-inset-bottom, 0px));
-  left: 50%;
-  transform: translateX(-50%);
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
   z-index: 100;
   display: flex;
   justify-content: center;
   pointer-events: none;
-  width: auto;
 }
 
 .floating-tip-pill {
