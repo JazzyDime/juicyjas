@@ -208,20 +208,21 @@ body {
 .featured-action {
   width: 100%;
   display: flex;
-  justify-content: center;
   margin-bottom: 22px;
 }
 
 .btn-featured {
-  display: inline-flex;
+  width: 100%;
+  display: flex;
   align-items: center;
   justify-content: center;
   background-color: var(--featured-blue);
   color: #ffffff;
   text-decoration: none;
   border-radius: var(--border-radius-pill);
-  padding: 8px 24px 8px 12px;
-  font-size: 13.5px;
+  padding: 6px 20px;
+  min-height: 58px;
+  font-size: 14px;
   font-weight: 600;
   gap: 12px;
   transition: background-color 0.15s ease, transform 0.1s ease;
@@ -236,10 +237,11 @@ body {
 }
 
 .btn-icon-slot {
-  width: 34px;
-  height: 34px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
-  background-color: rgba(255, 255, 255, 0.2);
+  background-color: #ffffff;
+  color: var(--featured-blue);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -247,11 +249,10 @@ body {
   overflow: hidden;
 }
 
-.btn-icon-slot svg,
-.btn-icon-slot img {
-  width: 20px;
-  height: 20px;
-  fill: #ffffff;
+.btn-icon-slot svg {
+  width: 22px;
+  height: 22px;
+  display: block;
 }
 
 .btn-text {
@@ -329,28 +330,49 @@ body {
   margin-right: 14px;
 }
 
-.social-icon-slot svg,
-.social-icon-slot img {
-  width: 24px;
-  height: 24px;
+.social-icon-slot svg {
   display: block;
 }
 
-/* Platform-specific base backgrounds for icon containers */
+/* Platform-specific base backgrounds and high-contrast icon colors */
 .snapchat-slot {
   background-color: #fffc00;
+  color: #000000;
+}
+
+.snapchat-slot svg {
+  width: 26px;
+  height: 26px;
 }
 
 .tiktok-slot {
   background-color: #000000;
+  color: #ffffff;
+}
+
+.tiktok-slot svg {
+  width: 22px;
+  height: 22px;
 }
 
 .instagram-slot {
   background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
+  color: #ffffff;
+}
+
+.instagram-slot svg {
+  width: 24px;
+  height: 24px;
 }
 
 .twitter-slot {
   background-color: #000000;
+  color: #ffffff;
+}
+
+.twitter-slot svg {
+  width: 20px;
+  height: 20px;
 }
 
 .social-label {
@@ -369,8 +391,9 @@ body {
     --card-gap: 10px;
   }
   .btn-featured {
-    font-size: 12.5px;
-    padding: 8px 18px 8px 10px;
+    font-size: 13px;
+    padding: 6px 14px;
+    min-height: 52px;
   }
   .social-link-card {
     padding: 5px 12px 5px 6px;
